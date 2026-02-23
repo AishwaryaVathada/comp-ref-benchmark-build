@@ -1,0 +1,23 @@
+# COMP-REF Benchmark Requirements
+# ================================
+
+# Core dependencies
+requests>=2.28
+pandas>=2.0
+Pillow>=10.0
+tqdm>=4.64
+
+# Environment variables
+python-dotenv>=1.0
+
+# Google Gemini (use OLD stable package - NOT google-genai)
+# The newer google-genai package has a 79-character truncation bug
+google-generativeai>=0.3
+
+# HuggingFace (optional - for open-source models)
+huggingface_hub>=0.20
+
+# Development (optional)
+# pytest>=7.0
+# black>=23.0
+# flake8>=6.0
