@@ -1,0 +1,56 @@
+# COMP-REF Benchmark .gitignore
+
+# Environment
+.env
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Data (large files - use HuggingFace/releases instead)
+data/synthetic/
+data/captions/
+data/results/
+
+# Keep description CSVs and benchmark
+!data/descriptions/
+!data/benchmark_final.csv
+
+# Checkpoints
+*_checkpoint.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+report/
